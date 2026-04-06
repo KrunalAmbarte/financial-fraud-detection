@@ -1,0 +1,21 @@
+# Large dataset - exceeds GitHub 100MB limit
+data/creditcard.csv
+
+# Processed numpy arrays - too large
+data/*.npy
+
+# SQLite database - regeneratable
+data/*.db
+
+# Power BI export CSVs - regeneratable
+data/powerbi_transactions.csv
+data/powerbi_fraud_by_hour.csv
+data/powerbi_fraud_by_amount.csv
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
